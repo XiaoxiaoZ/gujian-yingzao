@@ -82,6 +82,7 @@ dialog button{margin:18px 8px 0 0;padding:0 18px;border-radius:6px;background:va
 @media(max-height:560px){#tray{min-height:0}.card{flex-direction:row;flex-wrap:wrap;width:210px}.card img{width:80px;height:56px}.card b{width:100px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
+<style>#wechat{margin:0 0 16px}#wechat img{display:block;width:100%;max-width:480px;height:auto;padding:12px;box-sizing:border-box;background:#fff}#wechat summary{cursor:pointer;padding:8px 0}html[lang^=en] #wechat{display:none}</style>
 </head>
 <body>
 <header>
@@ -132,6 +133,7 @@ dialog button{margin:18px 8px 0 0;padding:0 18px;border-radius:6px;background:va
   <ul id="srcs"></ul>
   <!-- 捐助地址只写在这里，tools/web.mjs 会带到公开仓库的 README -->
   <p>游戏免费。喜欢的话，可以<a id="support" href="https://ko-fi.com/xiaoxiaozhang12113" target="_blank" rel="noopener noreferrer">在 Ko-fi 上支持作者</a></p>
+  <details id="wechat"><summary>微信赞赏码</summary><p>电脑上直接用微信扫。手机上先存图，再用微信从相册识别。</p><img src="wechat.png" width="1037" height="1037" loading="lazy" alt="微信赞赏码"></details>
   <button type="button" data-close>回去搭</button><button id="reset" type="button">拆掉重来</button>
 </dialog>
 <dialog id="joint">
