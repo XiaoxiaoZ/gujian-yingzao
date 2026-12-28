@@ -17,3 +17,13 @@
 整个游戏就是 `index.html` 一个文件，下载后不联网也能打开，只是标题字体会换成系统字体。
 
 三维画面用了 [three.js](https://threejs.org)，它的许可见 `THREE-LICENSE.txt`。
+
+## English
+
+Assemble real Chinese timber buildings in your browser, one part at a time. Open any joint up close and fit it by hand to see where there is a tenon, where a nail is needed, and where weight alone does the work.
+
+Play in English: https://xiaoxiaoz.github.io/gujian-yingzao/?lang=en
+
+Three to build: a three-column exercise, the Great Hall of Nanchan Temple (Wutai, Shanxi, 782) and the Main Gate of Dule Temple (Jizhou, Tianjin, 984).
+
+Sizes come from published papers and surveys, and every part lists its sources. Anything without a record is marked as inferred. This is a learning game, not a measured survey.
