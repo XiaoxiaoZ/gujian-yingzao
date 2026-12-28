@@ -27,3 +27,5 @@ Play in English: https://xiaoxiaoz.github.io/gujian-yingzao/?lang=en
 Three to build: a three-column exercise, the Great Hall of Nanchan Temple (Wutai, Shanxi, 782) and the Main Gate of Dule Temple (Jizhou, Tianjin, 984).
 
 Sizes come from published papers and surveys, and every part lists its sources. Anything without a record is marked as inferred. This is a learning game, not a measured survey.
+
+支持作者 / Support the author: https://ko-fi.com/xiaoxiaozhang12113
