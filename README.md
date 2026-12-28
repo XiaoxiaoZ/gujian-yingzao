@@ -4,17 +4,18 @@
 
 打开就能玩：https://xiaoxiaoz.github.io/gujian-yingzao/
 
-现在有三个可以搭：
+现在有四个可以搭：
 
 - 三柱小练习
 - 南禅寺大殿（山西五台，唐建中三年，782 年）
 - 独乐寺山门（天津蓟州，辽统和二年，984 年）
+- 冶底岱庙天齐殿（山西泽州，石柱题记北宋元祐三年，1088 年，金代重修）。尺寸来自一篇还没有经过同行评审的预印本
 
 构件的尺寸来自公开的论文和调查报告，页面里每一件都写了出处。没有查到记载、按构造推测的地方标着“推测”。它是学习用的游戏，不能当作实测图使用。
 
 进度存在你自己的浏览器里。换设备时，在“换一座”里导出进度码，到另一台设备粘贴导入。
 
-整个游戏就是 `index.html` 一个文件，下载后不联网也能打开，只是标题字体会换成系统字体。
+整个游戏就是 `index.html` 一个文件（赞赏码图片另放），下载后不联网也能打开，只是标题字体会换成系统字体。
 
 三维画面用了 [three.js](https://threejs.org)，它的许可见 `THREE-LICENSE.txt`。
 
@@ -24,7 +25,7 @@ Assemble real Chinese timber buildings in your browser, one part at a time. Open
 
 Play in English: https://xiaoxiaoz.github.io/gujian-yingzao/?lang=en
 
-Three to build: a three-column exercise, the Great Hall of Nanchan Temple (Wutai, Shanxi, 782) and the Main Gate of Dule Temple (Jizhou, Tianjin, 984).
+Four to build: a three-column exercise, the Great Hall of Nanchan Temple (Wutai, Shanxi, 782), the Main Gate of Dule Temple (Jizhou, Tianjin, 984) and Tianqi Hall of the Dai Temple at Yedi (Zezhou, Shanxi; column inscription 1088, later repaired in the Jin dynasty). Tianqi Hall's sizes come from a preprint that has not been peer reviewed.
 
 Sizes come from published papers and surveys, and every part lists its sources. Anything without a record is marked as inferred. This is a learning game, not a measured survey.
 
