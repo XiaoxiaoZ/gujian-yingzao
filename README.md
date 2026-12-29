@@ -4,7 +4,7 @@
 
 打开就能玩：https://xiaoxiaoz.github.io/gujian-yingzao/
 
-现在有九个可以搭：
+现在有十个可以搭：
 
 - 三柱小练习
 - 南禅寺大殿（山西五台，唐建中三年，782 年）
@@ -15,6 +15,7 @@
 - 延福寺大殿（浙江武义，元延祐四年，1317 年）。只搭元代的部分，明代加的下檐没有画。尺寸来自一篇还没有经过同行评审的预印本
 - 保国寺大殿（浙江宁波，北宋大中祥符六年，1013 年）。只搭宋代的部分，清代加的下檐没有画。尺寸来自一篇还没有经过同行评审的预印本，藻井里面怎样拼是推测
 - 独乐寺观音阁（天津蓟州，辽统和二年，984 年）。整座都搭，外面看两层，里面有三层。尺寸来自一篇还没有经过同行评审的预印本；榫卯和暗层的斜撑是推测，观音像、楼梯和天花没有搭
+- 高平二郎庙舞亭（山西高平，金大定二十三年，1183 年）。一座只有四根柱子的戏台，没有大梁，一共 243 件。尺寸来自一篇还没有经过同行评审的预印本；榫卯和转角斗栱里面的做法是推测
 
 构件的尺寸来自公开的论文和调查报告，页面里每一件都写了出处。没有查到记载、按构造推测的地方标着“推测”。它是学习用的游戏，不能当作实测图使用。
 
@@ -30,7 +31,7 @@ Assemble real Chinese timber buildings in your browser, one part at a time. Open
 
 Play in English: https://xiaoxiaoz.github.io/gujian-yingzao/?lang=en
 
-Nine to build: a three-column exercise, the Great Hall of Nanchan Temple (Wutai, Shanxi, 782), the Main Gate of Dule Temple (Jizhou, Tianjin, 984), Tianqi Hall of the Dai Temple at Yedi (Zezhou, Shanxi; column inscription 1088, later repaired in the Jin dynasty), the East Hall of Foguang Temple (Mount Wutai, Shanxi, 857; the cliff and terrace are only schematic), the third storey of the Yingxian Wooden Pagoda (Yingxian, Shanxi, 1056; the length of its bracket steps is inferred, as no survey figure for that storey was found), the Great Hall of Yanfu Temple (Wuyi, Zhejiang, 1317; only the Yuan part, without the lower eave added in the Ming), the Main Hall of Baoguo Temple (Ningbo, Zhejiang, 1013; only the Song part, without the lower eave added in the Qing; how its domed caissons fit together inside is inferred) and the Guanyin Pavilion of Dule Temple (Jizhou, Tianjin, 984; two storeys outside and three inside; the joinery and the braces in the hidden storey are inferred, and the statue, stairs and ceilings are left out). The sizes of Tianqi Hall, Yanfu Temple, Baoguo Temple and the Guanyin Pavilion come from preprints that have not been peer reviewed.
+Ten to build: a three-column exercise, the Great Hall of Nanchan Temple (Wutai, Shanxi, 782), the Main Gate of Dule Temple (Jizhou, Tianjin, 984), Tianqi Hall of the Dai Temple at Yedi (Zezhou, Shanxi; column inscription 1088, later repaired in the Jin dynasty), the East Hall of Foguang Temple (Mount Wutai, Shanxi, 857; the cliff and terrace are only schematic), the third storey of the Yingxian Wooden Pagoda (Yingxian, Shanxi, 1056; the length of its bracket steps is inferred, as no survey figure for that storey was found), the Great Hall of Yanfu Temple (Wuyi, Zhejiang, 1317; only the Yuan part, without the lower eave added in the Ming), the Main Hall of Baoguo Temple (Ningbo, Zhejiang, 1013; only the Song part, without the lower eave added in the Qing; how its domed caissons fit together inside is inferred), the Guanyin Pavilion of Dule Temple (Jizhou, Tianjin, 984; two storeys outside and three inside; the joinery and the braces in the hidden storey are inferred, and the statue, stairs and ceilings are left out) and the Erlang Temple Stage (Gaoping, Shanxi, 1183; four columns and no main beam; the joinery and the inside of the corner brackets are inferred). The sizes of Tianqi Hall, Yanfu Temple, Baoguo Temple, the Guanyin Pavilion and the Erlang Temple Stage come from preprints that have not been peer reviewed.
 
 Sizes come from published papers and surveys, and every part lists its sources. Anything without a record is marked as inferred. This is a learning game, not a measured survey.
 
