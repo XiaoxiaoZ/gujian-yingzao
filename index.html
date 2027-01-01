@@ -90,6 +90,7 @@ dialog button{margin:18px 8px 0 0;padding:0 18px;border-radius:6px;background:va
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 <style>#wechat{margin:0 0 16px}#wechat img{display:block;width:100%;max-width:480px;height:auto;padding:12px;box-sizing:border-box;background:#fff}#wechat summary{cursor:pointer;padding:8px 0}#wechat .en,html[lang^=en] #wechat .zh{display:none}html[lang^=en] #wechat .en{display:inline}</style>
+<style>#getapp{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;margin:12px 0 0;font-size:14px}#getapp a{flex:none;padding:11px 16px;border-radius:6px;background:var(--red);color:#fff;text-decoration:none;font-size:16px}#getapp span{overflow-wrap:anywhere}#choose h2:focus{outline:none}#getapp .en,html[lang^=en] #getapp .zh{display:none}html[lang^=en] #getapp .en{display:inline}</style>
 </head>
 <body>
 <header>
@@ -178,7 +179,8 @@ dialog button{margin:18px 8px 0 0;padding:0 18px;border-radius:6px;background:va
   <button id="dpush" type="button">推一推，看它晃</button><button type="button" data-close>看看成果</button><button id="next" type="button" hidden></button><button id="again" type="button">再搭一遍</button>
 </dialog>
 <dialog id="choose">
-  <h2>搭哪一座</h2>
+  <h2 tabindex="-1" autofocus>搭哪一座</h2>
+  <p id="getapp"><a href="Yingzao.apk" download><span class="zh">下载安卓版</span><span class="en">Get the Android app</span></a><span class="zh">安卓手机版，4.7 MB，安卓 8 以上，不用联网。苹果手机请直接用网页。<br>下载地址：xiaoxiaoz.github.io/gujian-yingzao/Yingzao.apk</span><span class="en">Android app, 4.7 MB, Android 8 or later, works offline. On an iPhone, just use this page.<br>Address: xiaoxiaoz.github.io/gujian-yingzao/Yingzao.apk</span></p>
   <div id="clist"></div>
   <p id="towuli"><a href="https://xiaoxiaoz.github.io/gujian-yingzao/wuli.html" target="_blank" rel="noopener">试试真的有重量的版本</a>：木头会倒、会滑、会掉，可以拽，可以地震。现在有三柱小练习、南禅寺大殿、独乐寺山门和岱庙天齐殿。</p>
   <details id="move"><summary>导出、导入进度（换设备接着搭）</summary>

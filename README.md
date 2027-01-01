@@ -46,4 +46,6 @@ Twenty-one to build: a three-column exercise, the Great Hall of Nanchan Temple (
 
 Sizes come from published papers and surveys, and every part lists its sources. Anything without a record is marked as inferred. This is a learning game, not a measured survey.
 
+安卓版 / Android app: https://xiaoxiaoz.github.io/gujian-yingzao/Yingzao.apk
+
 支持作者 / Support the author: https://ko-fi.com/xiaoxiaozhang12113
